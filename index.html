@@ -27,6 +27,7 @@
     <title>COMCEO - 2026精选AI服务平台 | 海外AI代充与订阅</title>
 
     <link rel="canonical" href="https://comceo.github.io">
+    <link rel="icon" href="data:,">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&family=Nunito:wght@700;800&display=swap" rel="stylesheet">
@@ -35,7 +36,6 @@
         :root {
             --primary-bg: #0d1120;
             --card-bg: rgba(255, 255, 255, 0.05);
-            --accent-blue: #3b82f6;
             --text-primary: #e8ecf4;
             --text-secondary: #98a2b8;
             --border-color: rgba(255, 255, 255, 0.09);
@@ -48,7 +48,7 @@
         }
 
         body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
             background: var(--primary-bg);
             color: var(--text-primary);
             line-height: 1.5;
@@ -200,7 +200,7 @@
 
         .products-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
             gap: 1.25rem;
             align-items: stretch;
         }
@@ -265,103 +265,18 @@
             filter: blur(15px);
         }
 
-        /* 彩虹色顺序: 红橙黄绿青蓝紫 */
-        /* 1. 红色 - HUTAO Card */
-        .card-red .card-icon {
-            background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
-        }
-        .card-red .tag {
-            background: rgba(239, 68, 68, 0.12);
-            color: #dc2626;
-        }
-        .card-red .cta-button {
-            background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
-            color: white;
-            box-shadow: 0 4px 15px rgba(239, 68, 68, 0.3);
-        }
-
-        /* 2. 橙色 */
-        .card-orange .card-icon {
-            background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
-        }
-        .card-orange .tag {
-            background: rgba(249, 115, 22, 0.12);
-            color: #ea580c;
-        }
-        .card-orange .cta-button {
-            background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
-            color: white;
-            box-shadow: 0 4px 15px rgba(249, 115, 22, 0.3);
-        }
-
-        /* 3. 黄色 */
-        .card-yellow .card-icon {
-            background: linear-gradient(135deg, #eab308 0%, #ca8a04 100%);
-        }
-        .card-yellow .tag {
-            background: rgba(234, 179, 8, 0.15);
-            color: #a16207;
-        }
-        .card-yellow .cta-button {
-            background: linear-gradient(135deg, #eab308 0%, #ca8a04 100%);
-            color: white;
-            box-shadow: 0 4px 15px rgba(234, 179, 8, 0.3);
-        }
-
-        /* 4. 绿色 */
-        .card-green .card-icon {
-            background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
-        }
-        .card-green .tag {
-            background: rgba(34, 197, 94, 0.12);
-            color: #16a34a;
-        }
-        .card-green .cta-button {
-            background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
-            color: white;
-            box-shadow: 0 4px 15px rgba(34, 197, 94, 0.3);
-        }
-
-        /* 5. 青色 */
-        .card-cyan .card-icon {
-            background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
-        }
-        .card-cyan .tag {
-            background: rgba(6, 182, 212, 0.12);
-            color: #0891b2;
-        }
-        .card-cyan .cta-button {
-            background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
-            color: white;
-            box-shadow: 0 4px 15px rgba(6, 182, 212, 0.3);
-        }
-
-        /* 6. 蓝色 */
+        /* 蓝色：与深色背景及现有蓝紫光效协调，按钮对比清晰 */
         .card-blue .card-icon {
             background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
         }
         .card-blue .tag {
             background: rgba(59, 130, 246, 0.12);
-            color: #2563eb;
+            color: #60a5fa;
         }
         .card-blue .cta-button {
-            background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
-            color: white;
+            background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+            color: #fff;
             box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
-        }
-
-        /* 7. 紫色 */
-        .card-purple .card-icon {
-            background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
-        }
-        .card-purple .tag {
-            background: rgba(139, 92, 246, 0.12);
-            color: #7c3aed;
-        }
-        .card-purple .cta-button {
-            background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
-            color: white;
-            box-shadow: 0 4px 15px rgba(139, 92, 246, 0.3);
         }
 
         .card-title-row {
@@ -390,8 +305,8 @@
         .product-description {
             color: var(--text-secondary);
             margin-bottom: 0.75rem;
-            font-size: 0.85rem;
-            line-height: 1.5;
+            font-size: 0.9rem;
+            line-height: 1.6;
             flex-grow: 1;
         }
 
@@ -496,25 +411,27 @@
             flex-wrap: wrap;
         }
 
-        .footer-links a {
+        .footer-links button {
+            min-height: 44px;
+            padding: 0 0.25rem;
+            border: 0;
+            background: none;
             color: var(--text-secondary);
-            text-decoration: none;
+            font: inherit;
             font-size: 0.85rem;
+            cursor: pointer;
             transition: color 0.3s;
         }
 
-        .footer-links a:hover {
+        .footer-links button:hover {
             color: var(--text-primary);
         }
 
-        .footer-links .footer-text {
-            color: var(--text-secondary);
-            font-size: 0.85rem;
-            transition: color 0.3s;
-        }
-
-        .footer-links .footer-text:hover {
-            color: var(--text-primary);
+        .logo:focus-visible,
+        .cta-button:focus-visible,
+        .footer-links button:focus-visible {
+            outline: 2px solid #93c5fd;
+            outline-offset: 4px;
         }
 
         .copyright {
@@ -550,17 +467,16 @@
         }
 
         .delay-1 { animation-delay: 0.1s; }
-        .delay-2 { animation-delay: 0.15s; }
-        .delay-3 { animation-delay: 0.2s; }
-        .delay-4 { animation-delay: 0.25s; }
-        .delay-5 { animation-delay: 0.3s; }
-        .delay-6 { animation-delay: 0.35s; }
-        .delay-7 { animation-delay: 0.4s; }
-        .delay-8 { animation-delay: 0.45s; }
-        .delay-9 { animation-delay: 0.5s; }
-        .delay-10 { animation-delay: 0.55s; }
-        .delay-11 { animation-delay: 0.6s; }
-        .delay-12 { animation-delay: 0.65s; }
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
     </style>
 
     <!-- 额外的SEO优化标签 -->
@@ -639,14 +555,6 @@
     "description": "精选AI工具与出海效率软件推荐平台"
 }
     </script>
-<base target="_blank">
-<base target="_blank">
-<base target="_blank">
-<base target="_blank">
-<base target="_blank">
-<base target="_blank">
-<base target="_blank">
-<base target="_blank">
 </head>
 <body>
     <div class="bg-animation"></div>
@@ -654,8 +562,8 @@
 
     <header>
         <nav>
-            <a href="#" class="logo">COMCEO</a>
-            <div class="badge">平台甄选</div>
+            <a href="./" class="logo" target="_self">COMCEO</a>
+            <div class="badge">客户信赖</div>
         </nav>
     </header>
 
@@ -667,7 +575,8 @@
 
         <section class="products-section" id="tools">
             <div class="products-grid">
-<!-- 1. 充值商城 - red --><article class="product-card card-red fade-in delay-1">
+                <!-- 充值商城 - 蓝色 -->
+                <article class="product-card card-blue fade-in delay-1">
                     <div class="card-header">
                         <div class="card-icon">🏪</div>
                         <div class="card-title-row">
@@ -691,52 +600,17 @@
                         </svg>
                     </a>
                 </article>
-
-
-
-
-
-
-
-<!-- 2. HutaoCard - orange --><article class="product-card card-orange fade-in delay-2">
-                    <div class="card-header">
-                        <div class="card-icon">💳</div>
-                        <div class="card-title-row">
-                            <h3>HutaoCard</h3>
-                            <span class="tag">AI订阅卡</span>
-                        </div>
-                    </div>
-                    <p class="product-description">
-                        海外虚拟信用卡平台，快速开卡，可用于ChatGPT、Gemini、Muse等AI的充值订阅服务（若打不开请开魔法，开卡前先咨询好官方客服）。
-                    </p>
-                    <ul class="features-list">
-                        <li>Visa/Master</li>
-                        <li>AI订阅支付</li>
-                        <li>支持支付宝</li>
-                        <li>安全稳定</li>
-                    </ul>
-                    <a href="https://hutaocards.com/login?code=bnnhhd" target="_blank" rel="noopener noreferrer" class="cta-button">
-                        立即开卡
-                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
-                        </svg>
-                    </a>
-                </article>
-
-
-
-
-</div>
+            </div>
         </section>
     </main>
 
     <footer>
         <div class="footer-content">
             <div class="footer-links">
-                <a href="#" onclick="event.preventDefault(); alert('用户您好，如果您在本网站上的某个平台购买产品后出现了售后问题，通过其官方客服没能得到解决，请联系本站客服');">投诉反馈</a>
-                <a href="#" onclick="event.preventDefault(); navigator.clipboard.writeText('3930323142').then(() => { alert('已复制到剪贴板，qq：3930323142；微信：YCHR365售前/售后/投诉'); }).catch(() => { prompt('请手动复制', '添加qq：3930323142'); });" title="点击复制QQ号">本站客服</a>
-                <a href="#" onclick="event.preventDefault(); navigator.clipboard.writeText('https://comceo.github.io').then(() => { alert('把本网站添加到浏览器的收藏夹或书签中'); }).catch(() => { prompt('请手动复制', 'https://comceo.github.io'); });">收藏本站</a>
-                <a href="#privacy">商务合作</a>
+                <button type="button" data-action="feedback">投诉反馈</button>
+                <button type="button" data-action="contact" title="点击复制客服联系方式">本站客服</button>
+                <button type="button" data-action="bookmark">收藏本站</button>
+                <button type="button" data-action="business">商务合作</button>
             </div>
             <p class="copyright">&copy; 2026 COMCEO. All rights reserved.</p>
         </div>
@@ -808,55 +682,44 @@
 }</script>
 
     <script>
-        // Smooth scroll for navigation links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            });
-        });
-
-        // Add scroll effect to header
-        let lastScroll = 0;
         const header = document.querySelector('header');
 
         window.addEventListener('scroll', () => {
-            const currentScroll = window.pageYOffset;
+            const isScrolled = window.scrollY > 50;
+            header.style.background = isScrolled ? 'rgba(13, 17, 32, 0.8)' : 'transparent';
+            header.style.backdropFilter = isScrolled ? 'blur(20px)' : 'none';
+        }, { passive: true });
 
-            if (currentScroll > 50) {
-                header.style.background = 'rgba(13, 17, 32, 0.8)';
-                header.style.backdropFilter = 'blur(20px)';
-            } else {
-                header.style.background = 'transparent';
-                header.style.backdropFilter = 'none';
+        function copyWithFallback(text, successMessage) {
+            const showFallback = () => window.prompt('请手动复制', text);
+
+            if (!navigator.clipboard || !window.isSecureContext) {
+                showFallback();
+                return;
             }
 
-            lastScroll = currentScroll;
-        });
+            navigator.clipboard.writeText(text)
+                .then(() => window.alert(successMessage))
+                .catch(showFallback);
+        }
 
-        // Intersection Observer for fade-in animations
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
+        const actions = {
+            feedback() {
+                window.alert('用户您好，如果您在本网站上的某个平台购买产品后出现了售后问题，通过其官方客服没能得到解决，请联系本站客服');
+            },
+            contact() {
+                copyWithFallback('QQ：3930323142；微信：YCHR365', '已复制客服联系方式：QQ 3930323142；微信 YCHR365');
+            },
+            bookmark() {
+                copyWithFallback('https://comceo.github.io', '网址已复制，请把本网站添加到浏览器的收藏夹或书签中');
+            },
+            business() {
+                copyWithFallback('QQ：3930323142；微信：YCHR365', '已复制商务合作联系方式：QQ 3930323142；微信 YCHR365');
+            }
         };
 
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.style.opacity = '1';
-                    entry.target.style.transform = 'translateY(0)';
-                }
-            });
-        }, observerOptions);
-
-        document.querySelectorAll('.product-card').forEach(card => {
-            observer.observe(card);
+        document.querySelectorAll('[data-action]').forEach(button => {
+            button.addEventListener('click', () => actions[button.dataset.action]?.());
         });
     </script>
 </body>
