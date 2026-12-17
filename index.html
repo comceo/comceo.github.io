@@ -372,11 +372,11 @@
         .faq-answer { max-width: 68ch; padding: 0 40px 28px 0; color: var(--muted); line-height: 1.8; }
         .faq-answer p { margin: 0; }
 
-        .final { background: var(--yellow); }
+        .final { background: #6607a5; }
         .final-inner { max-width: 1440px; margin: 0 auto; padding: 86px 40px 94px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 36px 24px; align-items: end; }
-        .final h2 { grid-column: 1 / 4; margin: 0; color: var(--navy); font-size: clamp(3rem, 6.7vw, 6.6rem); font-weight: 900; letter-spacing: -0.075em; line-height: 1.05; }
+        .final h2 { grid-column: 1 / 4; margin: 0; color: var(--white); font-size: clamp(3rem, 6.7vw, 6.6rem); font-weight: 900; letter-spacing: -0.075em; line-height: 1.05; }
         .final-action { grid-column: 4 / -1; padding-bottom: 8px; }
-        .final-action p { max-width: 350px; margin: 0 0 25px; color: var(--ink); }
+        .final-action p { max-width: 350px; margin: 0 0 25px; color: var(--white); }
 
         .site-footer { background: var(--navy); color: var(--white); }
         .footer-inner { max-width: 1440px; margin: 0 auto; padding: 26px 40px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
@@ -597,7 +597,6 @@
                 <button type="button" data-action="feedback">投诉反馈</button>
                 <button type="button" data-action="contact">本站客服</button>
                 <button type="button" data-action="bookmark">收藏本站</button>
-                <button type="button" data-action="business">商务合作</button>
             </div>
             <p class="copyright">© 2026 COMCEO. ALL RIGHTS RESERVED.</p>
         </div>
@@ -691,9 +690,6 @@
             },
             bookmark() {
                 copyWithFallback('https://comceo.github.io', '网址已复制，请把本网站添加到浏览器收藏夹或书签中。');
-            },
-            business() {
-                copyWithFallback('QQ：3930323142；微信：YCHR365', '已复制商务合作联系方式：QQ 3930323142；微信 YCHR365');
             }
         };
 
